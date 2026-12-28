@@ -105,6 +105,7 @@
 - [dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) - 完整 reverse-skill（85 个 SKILL.md）DSH Cordis 插件：逆向工程、授权渗透测试与安全研究技能包 (⭐118) · `复合项目`
 - [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) - Univer 官方 Office 插件：表格、文档、幻灯片、画布与关系表合一运行时，支持多 Agent 协作与版本化变更 (⭐644) · `插件`
 - [dsh-wsl-workspace-maintainers/dsh-wsl-workspace](https://github.com/dsh-wsl-workspace-maintainers/dsh-wsl-workspace) - Windows 上的 WSL 工作区插件：从 DSH 界面添加 Linux 工作区，让会话的 shell 与文件工具在对应发行版中运行 (⭐103) · `插件`
+- [Big-Dao/dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - 把 Windows 桌面端 DSH 会话放进 WSL 2 发行版运行：POSIX 登录 shell、直读发行版 ext4、GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 中沙箱运行 (⭐28) · `插件`
 - [edison7009/EchoBird](https://github.com/edison7009/EchoBird) - 一键安装 + 模型切换：覆盖 Claude Code、Codex、Grok、DSH、Kimi、Qwen、Aider 等 15+ 编程代理 (⭐3467) 🛡️QC:21 🔴 · `工具`
 - [EricWang1358/dsh-web-studyhub](https://github.com/EricWang1358/dsh-web-studyhub) - StudyHub 学习插件：从课件与笔记生成带出处的题目，支持间隔复习、错题分析和录音转写 (⭐157) · `插件`
 - [ExElectron/dsh-tool-hongtou](https://github.com/ExElectron/dsh-tool-hongtou) - 红头公文生成插件：两阶段解耦流水线（LLM 结构化提纲 + 确定性 Word 2003 XML 版式渲染）产出标准红头公文 (⭐27) · `插件`
