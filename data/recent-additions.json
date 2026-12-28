@@ -488,5 +488,12 @@
     "commit": "c2393fe6e66e6ebb0789c690e0b19708dd5ba804",
     "zh": "按工作区筛选、搜索和排序侧栏会话",
     "en": "Filter, search and reorder sidebar workspaces"
+  },
+  {
+    "repo": "home-i/dsh-window-size",
+    "added_on": "2026-12-28",
+    "commit": "e40ed36687203f7548fc4cc443abaa1e0b0d4e2a",
+    "zh": "记忆、恢复并调整 Windows 桌面窗口尺寸",
+    "en": "Remember, restore and adjust Windows desktop window size"
   }
 ]
